@@ -1,0 +1,51 @@
+# Build directories
+build/
+cmake-build-*/
+
+# Compiled Object files
+*.o
+*.obj
+
+# Compiled Dynamic libraries
+*.so
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+uart-wifi-bridge
+
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+!CMakeLists.txt
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Clangd cache
+.cache/
+.clangd
+.vscode-ctags
+
+# Claude specific
+.claude/
+
+# Local development
+local/
+
+# OS specific
+.DS_Store
+Thumbs.db
